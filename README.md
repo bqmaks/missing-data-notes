@@ -27,7 +27,7 @@
 
 ```markdown
 ::: tg-source
-[Пост от 01.12.2026](https://t.me/tabulated_stats/314)
+[Пост](https://t.me/tabulated_stats/314)
 :::
 ```
 

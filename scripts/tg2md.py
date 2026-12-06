@@ -204,8 +204,6 @@ def tidy(md: str) -> str:
 
 def message_md(m: dict, export_dir: str, copy_photos: str | None) -> str:
     date = m["date"][:16].replace("T", " ")
-    d = m["date"][:10].split("-")
-    ddmmyyyy = f"{d[2]}.{d[1]}.{d[0]}"
     head = f"<!-- tg:{m['id']} {date} -->"
     parts = [head]
     if "photo" in m:
@@ -221,7 +219,7 @@ def message_md(m: dict, export_dir: str, copy_photos: str | None) -> str:
         parts.append(tidy(rich_message_md(m)))
     elif m.get("text_entities"):
         parts.append(tidy(plain_message_md(m)))
-    parts.append(f"::: tg-source\n[Пост от {ddmmyyyy}](https://t.me/{CHANNEL}/{m['id']})\n:::")
+    parts.append(f"::: tg-source\n[Пост](https://t.me/{CHANNEL}/{m['id']})\n:::")
     return "\n\n".join(p.strip("\n") for p in parts) + "\n"
 
 
