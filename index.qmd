@@ -1,6 +1,6 @@
 ---
 title: "Пропущенные данные"
-subtitle: "Серия постов #NA из Telegram-канала Biostatistics on the Table"
+subtitle: "[t.me/tabulated_stats](https://t.me/tabulated_stats)"
 author: "Максим Кузнецов"
 date-modified: last-modified
 date-format: "D MMMM YYYY"
