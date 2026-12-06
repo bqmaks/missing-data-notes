@@ -1,0 +1,37 @@
+project:
+  type: book
+  output-dir: _site
+
+lang: ru
+
+book:
+  title: "Пропущенные данные"
+  subtitle: "Серия постов #NA из Telegram-канала Biostatistics on the Table"
+  author: "Максим Кузнецов"
+  date: last-modified
+  date-format: "D MMMM YYYY"
+  site-url: https://bqmaks.github.io/missing-data-notes/
+  repo-url: https://github.com/bqmaks/missing-data-notes
+  search: true
+  page-navigation: true
+  chapters:
+    - index.qmd
+    - intro.qmd
+    - what-is-missing.qmd
+    - poll-review.qmd
+    - potential-outcomes.qmd
+    - scorad.qmd
+    - definition-sources.qmd
+    - analysis-goal.qmd
+    - summary.qmd
+
+format:
+  html:
+    theme: [cosmo, styles.scss]
+    toc: true
+    toc-depth: 3
+    number-sections: true
+    number-depth: 3
+    anchor-sections: true
+    smooth-scroll: true
+    html-math-method: mathjax

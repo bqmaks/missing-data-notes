@@ -1,0 +1,19 @@
+/*-- scss:defaults --*/
+$primary: #006CC2;
+$link-color: #006CC2;
+
+/*-- scss:rules --*/
+// Ссылка на исходный пост в канале
+.tg-source {
+  font-size: 0.85em;
+  color: $gray-600;
+  text-align: right;
+  margin: -0.25rem 0 1.75rem;
+}
+.tg-source a {
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+}
