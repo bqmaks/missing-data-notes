@@ -30,162 +30,119 @@ ul.task-list li input[type="checkbox"] {
 </style>
 
 
-<script src="site_libs/quarto-nav/quarto-nav.js"></script>
-<script src="site_libs/quarto-nav/headroom.min.js"></script>
-<script src="site_libs/clipboard/clipboard.min.js"></script>
-<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
-<script src="site_libs/quarto-search/fuse.min.js"></script>
-<script src="site_libs/quarto-search/quarto-search.js"></script>
-<meta name="quarto:offset" content="./">
-<link href="./intro.html" rel="next">
-<script src="site_libs/quarto-html/quarto.js" type="module"></script>
-<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
-<script src="site_libs/quarto-html/popper.min.js"></script>
-<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="site_libs/quarto-html/anchor.min.js"></script>
-<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
-<script src="site_libs/bootstrap/bootstrap.min.js"></script>
-<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-3d476cfa238eeea927330f60f72c26ae.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
-<script id="quarto-search-options" type="application/json">{
-  "location": "sidebar",
-  "copy-button": false,
-  "collapse-after": 3,
-  "panel-placement": "start",
-  "type": "textbox",
-  "limit": 50,
-  "keyboard-shortcut": [
-    "f",
-    "/",
-    "s"
-  ],
-  "show-item-context": false,
-  "language": {
-    "search-no-results-text": "Поиск не дал результатов",
-    "search-matching-documents-text": "Результаты поиска",
-    "search-copy-link-title": "Скопировать ссылку",
-    "search-hide-matches-text": "Скрыть дополнительные результаты",
-    "search-more-match-text": "дополнительный результат в этом документе",
-    "search-more-matches-text": "дополнительных результата(-ов) в этом документе",
-    "search-clear-button-title": "Очистить",
-    "search-text-placeholder": "",
-    "search-detached-cancel-button-title": "Отменить",
-    "search-submit-button-title": "Найти",
-    "search-label": "Поиск"
-  }
-}</script>
+<script src="index_files/libs/clipboard/clipboard.min.js"></script>
+<script src="index_files/libs/quarto-html/quarto.js" type="module"></script>
+<script src="index_files/libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="index_files/libs/quarto-html/popper.min.js"></script>
+<script src="index_files/libs/quarto-html/tippy.umd.min.js"></script>
+<script src="index_files/libs/quarto-html/anchor.min.js"></script>
+<link href="index_files/libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="index_files/libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="index_files/libs/bootstrap/bootstrap.min.js"></script>
+<link href="index_files/libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="index_files/libs/bootstrap/bootstrap-67491febfb18e18c859e28d9f6b30f0e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <style>html{ scroll-behavior: smooth; }</style>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 </head>
 
-<body class="nav-sidebar floating quarto-light">
+<body class="quarto-light">
 
-<div id="quarto-search-results"></div>
-  <header id="quarto-header" class="headroom fixed-top">
-  <nav class="quarto-secondary-nav">
-    <div class="container-fluid d-flex">
-      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Переключить боковую панель навигации" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
-        <i class="bi bi-layout-text-sidebar-reverse"></i>
-      </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./index.html">О документе</a></li></ol></nav>
-        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Переключить боковую панель навигации" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
-        </a>
-      <button type="button" class="btn quarto-search-button" aria-label="Поиск" onclick="window.quartoOpenSearch();">
-        <i class="bi bi-search"></i>
-      </button>
-    </div>
-  </nav>
-</header>
-<!-- content -->
-<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
-<!-- sidebar -->
-  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
-    <div class="pt-lg-2 mt-2 text-left sidebar-header">
-    <div class="sidebar-title mb-0 py-0">
-      <a href="./">Пропущенные данные</a> 
-        <div class="sidebar-tools-main">
-    <a href="https://github.com/bqmaks/missing-data-notes" title="Исходный код" class="quarto-navigation-tool px-1" aria-label="Исходный код"><i class="bi bi-github"></i></a>
-</div>
-    </div>
-      </div>
-        <div class="mt-2 flex-shrink-0 align-items-center">
-        <div class="sidebar-search">
-        <div id="quarto-search" class="" title="Поиск"></div>
-        </div>
-        </div>
-    <div class="sidebar-menu-container"> 
-    <ul class="list-unstyled mt-1">
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./index.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text">О документе</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./intro.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Вступление</span></span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./what-is-missing.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Что такое пропущенное значение?</span></span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./poll-review.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Разбор опроса</span></span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./potential-outcomes.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Потенциальные исходы и главные страты</span></span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./scorad.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Четыре стратегии для смерти на реальном РКИ</span></span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./definition-sources.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Определение пропуска и основные источники</span></span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./analysis-goal.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Цель анализа определяет средства</span></span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./summary.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Подведем итог</span></span></a>
-  </div>
-</li>
-    </ul>
-    </div>
-</nav>
-<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
-<!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active">
+<div id="quarto-content" class="page-columns page-rows-contents page-layout-article toc-left">
+<div id="quarto-sidebar-toc-left" class="sidebar toc-left">
+  <nav id="TOC" role="doc-toc" class="toc-active">
     <h2 id="toc-title">Содержание</h2>
    
-  <ul>
-  <li><a href="#о-документе" id="toc-о-документе" class="nav-link active" data-scroll-target="#о-документе">О документе</a></li>
+  <ul class="collapse">
+  <li><a href="#sec-intro" id="toc-sec-intro" class="nav-link active" data-scroll-target="#sec-intro"><span class="header-section-number">1</span> Вступление</a>
+  <ul class="collapse">
+  <li><a href="#sec-myths-and-words" id="toc-sec-myths-and-words" class="nav-link" data-scroll-target="#sec-myths-and-words"><span class="header-section-number">1.1</span> Мифы и слова</a></li>
+  <li><a href="#sec-strange-names" id="toc-sec-strange-names" class="nav-link" data-scroll-target="#sec-strange-names"><span class="header-section-number">1.2</span> Странные названия</a></li>
+  <li><a href="#sec-honest-about-difficulty" id="toc-sec-honest-about-difficulty" class="nav-link" data-scroll-target="#sec-honest-about-difficulty"><span class="header-section-number">1.3</span> Честно о сложности</a></li>
+  </ul></li>
+  <li><a href="#sec-what-is-missing" id="toc-sec-what-is-missing" class="nav-link" data-scroll-target="#sec-what-is-missing"><span class="header-section-number">2</span> Что такое пропущенное значение?</a>
+  <ul class="collapse">
+  <li><a href="#sec-technical-problem" id="toc-sec-technical-problem" class="nav-link" data-scroll-target="#sec-technical-problem"><span class="header-section-number">2.1</span> Проблема первая – техническая</a></li>
+  <li><a href="#sec-substantive-problem" id="toc-sec-substantive-problem" class="nav-link" data-scroll-target="#sec-substantive-problem"><span class="header-section-number">2.2</span> Проблема вторая – содержательная, и она главная</a></li>
+  </ul></li>
+  <li><a href="#sec-poll-review" id="toc-sec-poll-review" class="nav-link" data-scroll-target="#sec-poll-review"><span class="header-section-number">3</span> Разбор опроса</a>
+  <ul class="collapse">
+  <li><a href="#sec-lost-sample" id="toc-sec-lost-sample" class="nav-link" data-scroll-target="#sec-lost-sample"><span class="header-section-number">3.1</span> Пробирку с биоматериалом потеряли в лаборатории</a></li>
+  <li><a href="#sec-missed-visit" id="toc-sec-missed-visit" class="nav-link" data-scroll-target="#sec-missed-visit"><span class="header-section-number">3.2</span> Качество жизни на очередном визите: участник жив, но не пришел</a></li>
+  <li><a href="#sec-income" id="toc-sec-income" class="nav-link" data-scroll-target="#sec-income"><span class="header-section-number">3.3</span> Респондент оставил без ответа вопрос о своем доходе</a></li>
+  <li><a href="#sec-no-opinion" id="toc-sec-no-opinion" class="nav-link" data-scroll-target="#sec-no-opinion"><span class="header-section-number">3.4</span> Респондент не ответил на вопрос о своем отношении к ИИ-доказательству гипотезы Римана</a></li>
+  <li><a href="#sec-ki67" id="toc-sec-ki67" class="nav-link" data-scroll-target="#sec-ki67"><span class="header-section-number">3.5</span> Уровень Ki-67 и HER2 опухоли на визите, где опухоли уже нет</a></li>
+  <li><a href="#sec-lod" id="toc-sec-lod" class="nav-link" data-scroll-target="#sec-lod"><span class="header-section-number">3.6</span> Концентрация вещества ниже предела обнаружения (LOD)</a></li>
+  </ul></li>
+  <li><a href="#sec-potential-outcomes-strata" id="toc-sec-potential-outcomes-strata" class="nav-link" data-scroll-target="#sec-potential-outcomes-strata"><span class="header-section-number">4</span> Потенциальные исходы и главные страты</a>
+  <ul class="collapse">
+  <li><a href="#sec-po-caveats" id="toc-sec-po-caveats" class="nav-link" data-scroll-target="#sec-po-caveats"><span class="header-section-number">4.1</span> Оговорки</a></li>
+  <li><a href="#sec-causal-missing-link" id="toc-sec-causal-missing-link" class="nav-link" data-scroll-target="#sec-causal-missing-link"><span class="header-section-number">4.2</span> Что связывает две области</a></li>
+  <li><a href="#sec-potential-outcomes" id="toc-sec-potential-outcomes" class="nav-link" data-scroll-target="#sec-potential-outcomes"><span class="header-section-number">4.3</span> Потенциальные исходы: причинно-следственный вывод как задача о пропусках</a></li>
+  <li><a href="#sec-hypothetical-estimands" id="toc-sec-hypothetical-estimands" class="nav-link" data-scroll-target="#sec-hypothetical-estimands"><span class="header-section-number">4.4</span> Гипотетические эстиманды – тоже пропуски</a></li>
+  <li><a href="#sec-principal-strata" id="toc-sec-principal-strata" class="nav-link" data-scroll-target="#sec-principal-strata"><span class="header-section-number">4.5</span> Смерть и главные страты</a></li>
+  <li><a href="#sec-sace" id="toc-sec-sace" class="nav-link" data-scroll-target="#sec-sace"><span class="header-section-number">4.6</span> Survivor comparison и SACE</a></li>
+  </ul></li>
+  <li><a href="#sec-scorad" id="toc-sec-scorad" class="nav-link" data-scroll-target="#sec-scorad"><span class="header-section-number">5</span> Четыре стратегии для смерти на реальном РКИ</a>
+  <ul class="collapse">
+  <li><a href="#sec-truncation-by-death" id="toc-sec-truncation-by-death" class="nav-link" data-scroll-target="#sec-truncation-by-death"><span class="header-section-number">5.1</span> Значения после смерти и пропуски</a></li>
+  <li><a href="#sec-cro-review" id="toc-sec-cro-review" class="nav-link" data-scroll-target="#sec-cro-review"><span class="header-section-number">5.2</span> Обзор Cro и соавторов</a></li>
+  <li><a href="#sec-scorad-trial" id="toc-sec-scorad-trial" class="nav-link" data-scroll-target="#sec-scorad-trial"><span class="header-section-number">5.3</span> Исследование SCORAD</a></li>
+  </ul></li>
+  <li><a href="#sec-definition-sources" id="toc-sec-definition-sources" class="nav-link" data-scroll-target="#sec-definition-sources"><span class="header-section-number">6</span> Определение пропуска и основные источники</a>
+  <ul class="collapse">
+  <li><a href="#sec-sources" id="toc-sec-sources" class="nav-link" data-scroll-target="#sec-sources"><span class="header-section-number">6.1</span> Основные источники</a></li>
+  </ul></li>
+  <li><a href="#sec-analysis-goal" id="toc-sec-analysis-goal" class="nav-link" data-scroll-target="#sec-analysis-goal"><span class="header-section-number">7</span> Цель анализа определяет средства</a>
+  <ul class="collapse">
+  <li><a href="#sec-estimator-properties" id="toc-sec-estimator-properties" class="nav-link" data-scroll-target="#sec-estimator-properties"><span class="header-section-number">7.1</span> Субстантивная модель и свойства метода</a></li>
+  <li><a href="#sec-same-goal" id="toc-sec-same-goal" class="nav-link" data-scroll-target="#sec-same-goal"><span class="header-section-number">7.2</span> С пропусками цель та же</a></li>
+  <li><a href="#sec-imputation-not-prediction" id="toc-sec-imputation-not-prediction" class="nav-link" data-scroll-target="#sec-imputation-not-prediction"><span class="header-section-number">7.3</span> Импутация – не предсказание</a></li>
+  <li><a href="#sec-missforest" id="toc-sec-missforest" class="nav-link" data-scroll-target="#sec-missforest"><span class="header-section-number">7.4</span> missForest: правильный ответ на другой вопрос</a></li>
+  </ul></li>
+  <li><a href="#sec-summary" id="toc-sec-summary" class="nav-link" data-scroll-target="#sec-summary"><span class="header-section-number">8</span> Подведем итог</a>
+  <ul class="collapse">
+  <li><a href="#sec-prerequisites" id="toc-sec-prerequisites" class="nav-link" data-scroll-target="#sec-prerequisites"><span class="header-section-number">8.1</span> Пререквизиты</a></li>
+  <li><a href="#sec-missing-definition" id="toc-sec-missing-definition" class="nav-link" data-scroll-target="#sec-missing-definition"><span class="header-section-number">8.2</span> Что такое пропуск</a></li>
+  <li><a href="#sec-what-we-want" id="toc-sec-what-we-want" class="nav-link" data-scroll-target="#sec-what-we-want"><span class="header-section-number">8.3</span> Чего мы хотим</a></li>
+  <li><a href="#sec-inside-model" id="toc-sec-inside-model" class="nav-link" data-scroll-target="#sec-inside-model"><span class="header-section-number">8.4</span> Что находится внутри <span class="math inline">\(f(Y \mid \theta)\)</span></a></li>
+  <li><a href="#sec-whats-next" id="toc-sec-whats-next" class="nav-link" data-scroll-target="#sec-whats-next"><span class="header-section-number">8.5</span> Что дальше</a></li>
+  <li><a href="#sec-reasoning-order" id="toc-sec-reasoning-order" class="nav-link" data-scroll-target="#sec-reasoning-order"><span class="header-section-number">8.6</span> Порядок рассуждения</a></li>
+  </ul></li>
   </ul>
 </nav>
-    </div>
-<!-- main -->
+</div>
+<div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
+</div>
 <main class="content" id="quarto-document-content">
 
 <header id="title-block-header" class="quarto-title-block default">
@@ -205,13 +162,13 @@ ul.task-list li input[type="checkbox"] {
           </div>
   </div>
     
+  
     <div>
-    <div class="quarto-title-meta-heading">Дата публикации</div>
+    <div class="quarto-title-meta-heading">Файл изменен</div>
     <div class="quarto-title-meta-contents">
-      <p class="date">6 декабря 2026</p>
+      <p class="date-modified">6 декабря 2026</p>
     </div>
   </div>
-  
     
   </div>
   
@@ -219,17 +176,626 @@ ul.task-list li input[type="checkbox"] {
 
 </header>
 
-
-<section id="о-документе" class="level1 unnumbered">
-<h1 class="unnumbered">О документе</h1>
-<p>Здесь собраны посты серии #NA о пропущенных данных из Telegram-канала <a href="https://t.me/tabulated_stats">Biostatistics on the Table</a>. Серия идет параллельно курсу «<a href="https://bqmaks.github.io/missing-data-2026/">Анализ неполных данных в R</a>».</p>
-<p>Посты расположены в хронологическом порядке. Тексты совпадают с опубликованными в канале, исправлены только опечатки; длинные посты разбиты на разделы. После текста каждого поста стоит ссылка на него в канале: обсуждение и комментарии остаются там.</p>
-<p>На любую главу и любой раздел можно дать ссылку: значок ссылки появляется при наведении на заголовок.</p>
-
-
+<nav id="TOC-body" role="doc-toc">
+    <h2 id="toc-title">Содержание</h2>
+   
+  <ul>
+  <li><a href="#sec-intro" id="toc-sec-intro"><span class="header-section-number">1</span> Вступление</a>
+  <ul>
+  <li><a href="#sec-myths-and-words" id="toc-sec-myths-and-words"><span class="header-section-number">1.1</span> Мифы и слова</a></li>
+  <li><a href="#sec-strange-names" id="toc-sec-strange-names"><span class="header-section-number">1.2</span> Странные названия</a></li>
+  <li><a href="#sec-honest-about-difficulty" id="toc-sec-honest-about-difficulty"><span class="header-section-number">1.3</span> Честно о сложности</a></li>
+  </ul></li>
+  <li><a href="#sec-what-is-missing" id="toc-sec-what-is-missing"><span class="header-section-number">2</span> Что такое пропущенное значение?</a>
+  <ul>
+  <li><a href="#sec-technical-problem" id="toc-sec-technical-problem"><span class="header-section-number">2.1</span> Проблема первая – техническая</a></li>
+  <li><a href="#sec-substantive-problem" id="toc-sec-substantive-problem"><span class="header-section-number">2.2</span> Проблема вторая – содержательная, и она главная</a></li>
+  </ul></li>
+  <li><a href="#sec-poll-review" id="toc-sec-poll-review"><span class="header-section-number">3</span> Разбор опроса</a>
+  <ul>
+  <li><a href="#sec-lost-sample" id="toc-sec-lost-sample"><span class="header-section-number">3.1</span> Пробирку с биоматериалом потеряли в лаборатории</a></li>
+  <li><a href="#sec-missed-visit" id="toc-sec-missed-visit"><span class="header-section-number">3.2</span> Качество жизни на очередном визите: участник жив, но не пришел</a></li>
+  <li><a href="#sec-income" id="toc-sec-income"><span class="header-section-number">3.3</span> Респондент оставил без ответа вопрос о своем доходе</a></li>
+  <li><a href="#sec-no-opinion" id="toc-sec-no-opinion"><span class="header-section-number">3.4</span> Респондент не ответил на вопрос о своем отношении к ИИ-доказательству гипотезы Римана</a></li>
+  <li><a href="#sec-ki67" id="toc-sec-ki67"><span class="header-section-number">3.5</span> Уровень Ki-67 и HER2 опухоли на визите, где опухоли уже нет</a></li>
+  <li><a href="#sec-lod" id="toc-sec-lod"><span class="header-section-number">3.6</span> Концентрация вещества ниже предела обнаружения (LOD)</a></li>
+  </ul></li>
+  <li><a href="#sec-potential-outcomes-strata" id="toc-sec-potential-outcomes-strata"><span class="header-section-number">4</span> Потенциальные исходы и главные страты</a>
+  <ul>
+  <li><a href="#sec-po-caveats" id="toc-sec-po-caveats"><span class="header-section-number">4.1</span> Оговорки</a></li>
+  <li><a href="#sec-causal-missing-link" id="toc-sec-causal-missing-link"><span class="header-section-number">4.2</span> Что связывает две области</a></li>
+  <li><a href="#sec-potential-outcomes" id="toc-sec-potential-outcomes"><span class="header-section-number">4.3</span> Потенциальные исходы: причинно-следственный вывод как задача о пропусках</a></li>
+  <li><a href="#sec-hypothetical-estimands" id="toc-sec-hypothetical-estimands"><span class="header-section-number">4.4</span> Гипотетические эстиманды – тоже пропуски</a></li>
+  <li><a href="#sec-principal-strata" id="toc-sec-principal-strata"><span class="header-section-number">4.5</span> Смерть и главные страты</a></li>
+  <li><a href="#sec-sace" id="toc-sec-sace"><span class="header-section-number">4.6</span> Survivor comparison и SACE</a></li>
+  </ul></li>
+  <li><a href="#sec-scorad" id="toc-sec-scorad"><span class="header-section-number">5</span> Четыре стратегии для смерти на реальном РКИ</a>
+  <ul>
+  <li><a href="#sec-truncation-by-death" id="toc-sec-truncation-by-death"><span class="header-section-number">5.1</span> Значения после смерти и пропуски</a></li>
+  <li><a href="#sec-cro-review" id="toc-sec-cro-review"><span class="header-section-number">5.2</span> Обзор Cro и соавторов</a></li>
+  <li><a href="#sec-scorad-trial" id="toc-sec-scorad-trial"><span class="header-section-number">5.3</span> Исследование SCORAD</a></li>
+  </ul></li>
+  <li><a href="#sec-definition-sources" id="toc-sec-definition-sources"><span class="header-section-number">6</span> Определение пропуска и основные источники</a>
+  <ul>
+  <li><a href="#sec-sources" id="toc-sec-sources"><span class="header-section-number">6.1</span> Основные источники</a></li>
+  </ul></li>
+  <li><a href="#sec-analysis-goal" id="toc-sec-analysis-goal"><span class="header-section-number">7</span> Цель анализа определяет средства</a>
+  <ul>
+  <li><a href="#sec-estimator-properties" id="toc-sec-estimator-properties"><span class="header-section-number">7.1</span> Субстантивная модель и свойства метода</a></li>
+  <li><a href="#sec-same-goal" id="toc-sec-same-goal"><span class="header-section-number">7.2</span> С пропусками цель та же</a></li>
+  <li><a href="#sec-imputation-not-prediction" id="toc-sec-imputation-not-prediction"><span class="header-section-number">7.3</span> Импутация – не предсказание</a></li>
+  <li><a href="#sec-missforest" id="toc-sec-missforest"><span class="header-section-number">7.4</span> missForest: правильный ответ на другой вопрос</a></li>
+  </ul></li>
+  <li><a href="#sec-summary" id="toc-sec-summary"><span class="header-section-number">8</span> Подведем итог</a>
+  <ul>
+  <li><a href="#sec-prerequisites" id="toc-sec-prerequisites"><span class="header-section-number">8.1</span> Пререквизиты</a></li>
+  <li><a href="#sec-missing-definition" id="toc-sec-missing-definition"><span class="header-section-number">8.2</span> Что такое пропуск</a></li>
+  <li><a href="#sec-what-we-want" id="toc-sec-what-we-want"><span class="header-section-number">8.3</span> Чего мы хотим</a></li>
+  <li><a href="#sec-inside-model" id="toc-sec-inside-model"><span class="header-section-number">8.4</span> Что находится внутри <span class="math inline">\(f(Y \mid \theta)\)</span></a></li>
+  <li><a href="#sec-whats-next" id="toc-sec-whats-next"><span class="header-section-number">8.5</span> Что дальше</a></li>
+  <li><a href="#sec-reasoning-order" id="toc-sec-reasoning-order"><span class="header-section-number">8.6</span> Порядок рассуждения</a></li>
+  </ul></li>
+  </ul>
+</nav>
+<section id="sec-intro" class="level1" data-number="1">
+<h1 data-number="1"><span class="header-section-number">1</span> Вступление</h1>
+<p>Сейчас я читаю курс по анализу неполных данных и решил параллельно запустить здесь серию постов о пропущенных значениях. Отчасти потому, что тема того заслуживает, отчасти – потому что это еще один способ проверить, понимаешь ли ты в ней что-то сам.</p>
+<p>Пропуски есть почти в любом реальном наборе данных, а в биомедицине, возможно, особенно. Участники выбывают из исследований, пробирки теряются, анкеты заполняют не до конца. При этом «не обрабатывать» пропуски не получится: если вы ничего специально не делаете, решение уже принято за вас. <code>lm()</code> молча выбросит неполные строки, <code>mean(x, na.rm = TRUE)</code> посчитает среднее по тем, у кого значение есть. Это тоже методы работы с пропусками – со своими очень сильными допущениями, просто нигде и никак не сформулированными.</p>
+<section id="sec-myths-and-words" class="level2" data-number="1.1">
+<h2 data-number="1.1" class="anchored" data-anchor-id="sec-myths-and-words"><span class="header-section-number">1.1</span> Мифы и слова</h2>
+<p>Вокруг пропущенных данных много мифов, а рекомендации из разных источников выглядят так, будто подходы несогласованы и не имеют ясного теоретического основания, хотя у теории есть стройный фундамент, заложенный Дональдом Рубиным в 1970-х. Но вменяемые материалы по теме найти трудно (<a href="https://t.me/tabulated_stats/75">писал об этом</a>), а невменяемых, к сожалению, хватает.</p>
+<p>Путаница начинается уже с первых слов. Как перевести термин «missing data»? Встречаются «пропущенные данные», «пропущенные значения», «пропуски в данных», «отсутствующие значения», а про набор данных в целом говорят «неполные данные» (incomplete data). Мне ближе «пропущенные».</p>
+<p>С imputation не лучше: импутация, восполнение, заполнение, подстановка и даже «вменение» – отчасти отсюда и каламбур про (не)вменяемые материалы.</p>
+</section>
+<section id="sec-strange-names" class="level2" data-number="1.2">
+<h2 data-number="1.2" class="anchored" data-anchor-id="sec-strange-names"><span class="header-section-number">1.2</span> Странные названия</h2>
+<p>Дальше – больше. Классификация механизмов пропусков по Рубину – MCAR, MAR и MNAR (missing completely at random, missing at random, missing not at random) – с точки зрения терминов выглядит странно. MAR не означает, что пропуски случайны в бытовом смысле. Посмотрите, как начинается раздел про MAR в английской Википедии: «MAR occurs when the missingness is not random». В русских переводах – «полностью случайные», «случайные» и «неслучайные» пропуски – путаница только усиливается.</p>
+<p>Andrew Heiss замечательно отметил: «As a field, statistics is really bad at naming things». Дэвид Хэнд даже предложил для механизмов свои, более говорящие названия – о них, как и о самих механизмах, поговорим отдельно.</p>
+</section>
+<section id="sec-honest-about-difficulty" class="level2" data-number="1.3">
+<h2 data-number="1.3" class="anchored" data-anchor-id="sec-honest-about-difficulty"><span class="header-section-number">1.3</span> Честно о сложности</h2>
+<p>Это как раз тот случай, о котором я писал в <a href="https://t.me/tabulated_stats/232">новогоднем посте</a>: тема сложная, и в первую очередь для меня самого.</p>
+<p>Трудность не только в формулах, но и в том, что ключевые допущения здесь касаются значений, которых мы не видим. А между «интуитивно понятным» и валидным методом часто лежит пропасть.</p>
+<div class="tg-source">
+<p><a href="https://t.me/tabulated_stats/304">Пост от 30.11.2026</a></p>
+</div>
+</section>
+</section>
+<section id="sec-what-is-missing" class="level1" data-number="2">
+<h1 data-number="2"><span class="header-section-number">2</span> Что такое пропущенное значение?</h1>
+<p>Откройте почти любую таблицу из реального исследования, и вы увидите что-то вроде этого: в одних ячейках пусто, в других – <code>NA</code>, <code>NULL</code> или «нет данных», в поле «Пол» стоит <code>999</code>, а у одного пациента систолическое давление равно <code>0</code>. Нередко – все сразу в одном файле.</p>
+<p><img src="images/tg-308.jpg" class="img-fluid" alt="Таблица с данными пациентов: пустые ячейки, NA, NULL, «нет данных», 999 в поле «Пол» и 0 в систолическом давлении"></p>
+<section id="sec-technical-problem" class="level2" data-number="2.1">
+<h2 data-number="2.1" class="anchored" data-anchor-id="sec-technical-problem"><span class="header-section-number">2.1</span> Проблема первая – техническая</h2>
+<p>Программы понимают только часть этих обозначений. Например, <code>readr::read_csv()</code> по умолчанию считает пропусками только пустые ячейки и строку “NA”. Остальное он прочитает как обычные значения – и статистики посчитает вместе с ними.</p>
+<p>С нулем в САД повезло: давления 0 у живого человека не бывает, так что это точно код пропуска. Хуже, когда пропуск закодирован правдоподобным значением – например, нулем в числе госпитализаций или сигарет в день. Между тем почти вся теория неполных данных предполагает, что про каждую ячейку известно, наблюдалась она или нет.</p>
+</section>
+<section id="sec-substantive-problem" class="level2" data-number="2.2">
+<h2 data-number="2.2" class="anchored" data-anchor-id="sec-substantive-problem"><span class="header-section-number">2.2</span> Проблема вторая – содержательная, и она главная</h2>
+<p>За одинаково записанным <code>NA</code> могут стоять совершенно разные ситуации. Чтобы их различать, нужно определение. Определение из книги Little и Rubin «Statistical Analysis with Missing Data» (3-е изд., Definition 1.1): пропущенные данные – это ненаблюдаемые значения, которые имели бы содержательный смысл для анализа, если бы наблюдались; иными словами, за пропуском скрывается осмысленное значение.</p>
+<p>В определении два условия. Во-первых, значение должно существовать – должно быть, что скрывать. Во-вторых, оно должно иметь смысл именно для нашего анализа. Пустая ячейка сама по себе не гарантирует ни того, ни другого.</p>
+<div class="tg-source">
+<p><a href="https://t.me/tabulated_stats/305">Пост от 30.11.2026</a></p>
+</div>
+</section>
+</section>
+<section id="sec-poll-review" class="level1" data-number="3">
+<h1 data-number="3"><span class="header-section-number">3</span> Разбор опроса</h1>
+<p>В <a href="https://t.me/tabulated_stats/306">опросе</a> я предупреждал, что не у всех пунктов есть однозначный правильный ответ.</p>
+<p>Я слукавил 😊</p>
+<p>Это не совсем так: в статистике всегда есть правильный ответ, и он один – it depends. Тим Моррис очень удачно <a href="https://tpmorris.substack.com/p/estimands-addressing-some-recent">сформулировал для эстиматоров</a> (методов оценивания): спрашивать нужно не «смещен ли метод», а «смещен относительно какого эстиманда?».</p>
+<p><img src="images/tg-310.jpg" class="img-fluid" alt="Мем: попугай в академической шапочке, подпись «Parrot learns how to say &quot;it depends&quot; and gets a CS degree»" width="400"></p>
+<p>В дальнейшем разборе в качестве основного критерия мы будем использовать определение Little и Rubin (Definition 1.1): пропуск – ненаблюдаемое значение, которое имело бы смысл для анализа, если бы его наблюдали.</p>
+<p>Для каждого пункта проверяем два условия:</p>
+<ol type="1">
+<li><p>существует ли у этого человека содержательно определенное значение, которое мы просто не знаем?</p>
+<p>Если значения нет, вопрос к этому случаю неприменим, и <code>NA</code> означает «не применимо», а не «не знаем».</p></li>
+<li><p>имеет ли это значение смысл для нашего анализа?</p>
+<p>Ответ на второй вопрос зависит от того, что мы хотим оценить, – отсюда и it depends.</p></li>
+</ol>
+<p>Ниже я постепенно буду высказывать свое видение. Только сразу скажу, что методы анализа – тема следующих постов, поэтому здесь я их затрагиваю только косвенно. Возможные варианты решения проблемы кратко описаны только для случаев, которые под определение не попадают или попадают в него частично.</p>
+<div class="tg-source">
+<p><a href="https://t.me/tabulated_stats/309">Пост от 01.12.2026</a></p>
+</div>
+<section id="sec-lost-sample" class="level2" data-number="3.1">
+<h2 data-number="3.1" class="anchored" data-anchor-id="sec-lost-sample"><span class="header-section-number">3.1</span> Пробирку с биоматериалом потеряли в лаборатории</h2>
+<p>Начну с самых простых, на мой взгляд, ситуаций, которые полностью попадают под определение.</p>
+<p>С точки зрения определения это самый «чистый» случай. В момент забора концентрация маркера у человека была определенным числом, для анализа оно осмысленно, мы его просто не измерили (даже с учетом возможных ошибок измерения). Несколько удивительно, что этот пункт отметили так мало людей, проголосовавших на данный момент. Интересно узнать мотивацию тех, кто считает, что это не пропуск.</p>
+<div class="tg-source">
+<p><a href="https://t.me/tabulated_stats/311">Пост от 01.12.2026</a></p>
+</div>
+</section>
+<section id="sec-missed-visit" class="level2" data-number="3.2">
+<h2 data-number="3.2" class="anchored" data-anchor-id="sec-missed-visit"><span class="header-section-number">3.2</span> Качество жизни на очередном визите: участник жив, но не пришел</h2>
+<p>У живого человека в день визита было определенное качество жизни, и для анализа оно осмысленно. Значение существует, но неизвестно – это пропуск.</p>
+<p>Важная деталь – почему он не пришел. ICH E9(R1) различает выбывание из исследования и интеркуррентные события – события после начала лечения, которые влияют на интерпретацию или само существование измерений (прекращение лечения, переход на другую терапию, экстренная терапия, смерть).</p>
+<p>Выбывание и пропущенный визит порождают пропуски; <a href="https://www.bmj.com/content/384/bmj-2023-076316">в обзоре по ICH E9(R1)</a>: «Missing data or loss to follow-up are not intercurrent events». Интеркуррентные события учитывают раньше – в определении эстиманда, то есть того, что именно мы оцениваем.</p>
+<p>Если участник не пришел, потому что прекратил лечение, ответ на вопрос «пропуск ли это и пропуск чего?» зависит от эстиманда.</p>
+<p>При <em>treatment policy strategy</em> (исход используют независимо от того, произошло ли интеркуррентное событие, в духе ITT) нас интересует качество жизни при назначенной стратегии лечения со всеми прекращениями и переключениями, и у этого участника это обычный пропуск.</p>
+<p>При <em>hypothetical strategy</em> (если бы участник продолжил лечение) нужное нам значение – качество жизни в мире, где лечение не прекращалось. Его у этого участника не будет, даже если он придет на следующие визиты: это пропущенный потенциальный исход, о котором – в запланированном посте о <a href="#sec-potential-outcomes-strata">потенциальных исходах</a>.</p>
+<p>И еще: не пришел он, возможно, потому, что плохо себя чувствовал. Значение от этого не перестает быть пропуском, но это важно для того, как его анализировать, – к этому вернемся в постах о механизмах.</p>
+<div class="tg-source">
+<p><a href="https://t.me/tabulated_stats/311">Пост от 01.12.2026</a></p>
+</div>
+</section>
+<section id="sec-income" class="level2" data-number="3.3">
+<h2 data-number="3.3" class="anchored" data-anchor-id="sec-income"><span class="header-section-number">3.3</span> Респондент оставил без ответа вопрос о своем доходе</h2>
+<p>Доход у человека есть, это определенное число, и для анализа оно осмысленно; человек просто не захотел его назвать. Это первый пример пропуска в книге Little и Rubin: здесь естественно считать, что «there are actual underlying values». Это один из самых неприятных пропусков, потому что решение промолчать, скорее всего, связано с самим доходом: чаще молчат люди с очень высоким или очень низким доходом. Пропуском значение от этого быть не перестает, но к этой связи мы вернемся в постах о механизмах пропусков.</p>
+<div class="tg-source">
+<p><a href="https://t.me/tabulated_stats/311">Пост от 01.12.2026</a></p>
+</div>
+</section>
+<section id="sec-no-opinion" class="level2" data-number="3.4">
+<h2 data-number="3.4" class="anchored" data-anchor-id="sec-no-opinion"><span class="header-section-number">3.4</span> Респондент не ответил на вопрос о своем отношении к ИИ-доказательству гипотезы Римана</h2>
+<p>За отсутствием ответа могут стоять две разные ситуации.</p>
+<p>Человек может иметь мнение и не хотеть его раскрывать – тогда существует определенное, но неизвестное значение, и это пропуск. А может мнения не иметь вовсе – тогда скрывать нечего, и вопрос «за или против?» к нему неприменим.</p>
+<p>Little и Rubin разбирают похожий случай в самом начале книги: если человек не может выразить предпочтение, неочевидно, что за отсутствием ответа скрыто определенное предпочтение; отсутствие ответа – «essentially an additional point in the sample space», категория «no preference» или «don’t know».</p>
+<p>Надеюсь, что про ИИ-доказательство гипотезы Римана мнения у большинства просто нет.</p>
+<div class="tg-source">
+<p><a href="https://t.me/tabulated_stats/311">Пост от 01.12.2026</a></p>
+</div>
+<section id="sec-no-opinion-options" class="level3" data-number="3.4.1">
+<h3 data-number="3.4.1" class="anchored" data-anchor-id="sec-no-opinion-options"><span class="header-section-number">3.4.1</span> Варианты решения</h3>
+<p>Я совсем не специалист по опросам, но попробую предложить возможные варианты решения проблемы:</p>
+<p><em>Разделить причины еще при сборе данных:</em> в анкете отдельно «нет мнения / не знаю» и «не хочу отвечать». Тогда первые – полноценная категория ответа, а пропусками остаются только вторые.</p>
+<p><em>«Нет мнения» как отдельная категория</em> (за / против / нет мнения). Требует, чтобы отсутствие мнения можно было отличить от отказа отвечать.</p>
+<p><em>Анализ среди имеющих мнение</em>. Не имеющие мнения – не пропуск, а люди вне целевой популяции; отказавшиеся раскрыть мнение остаются пропусками внутри нее.</p>
+<p><em>Выбор по эстиманду.</em> Little и Rubin показывают на примере опроса перед референдумом (Example 1.3), что все зависит от того, что мы оцениваем. Для тех, кто не ответил, но пойдет голосовать, определение применимо; для тех, кто голосовать не будет, – нет, если нас интересуют только голосующие. А если по правилам референдума неявившиеся засчитываются как «против», определение применимо ко всем.</p>
+<div class="tg-source">
+<p><a href="https://t.me/tabulated_stats/312">Пост от 01.12.2026</a></p>
+</div>
+</section>
+</section>
+<section id="sec-ki67" class="level2" data-number="3.5">
+<h2 data-number="3.5" class="anchored" data-anchor-id="sec-ki67"><span class="header-section-number">3.5</span> Уровень Ki-67 и HER2 опухоли на визите, где опухоли уже нет</h2>
+<p>В комментариях справедливо заметили, что нужно определиться, что значит «опухоли нет».</p>
+<p>Я понимаю, что определение события является центральным для дизайна любого исследования. Мне бы хотелось изолировать проблему пропусков от всего остального, то есть сформулировать некоторые допущения, а замечание в комментариях – хорошая точка для старта.</p>
+<p>Уточнения по вопросу (я имею опосредованное отношение к онкологии, поэтому не судите строго ☺️): речь о раке молочной железы после неоадъювантной (предоперационной) терапии и операции, «опухоли нет» – полный патоморфологический ответ (pCR): при гистологическом исследовании удаленного материала – ткани молочной железы и исследованных регионарных лимфоузлов – не найдено остаточного инвазивного рака; статус «опухоль есть / опухоли нет» установлен по всему материалу и без ошибок; Ki-67 и HER2 измеряют на клетках инвазивной опухоли.</p>
+<p>При этих допущениях у опухоли, которой нет, нет ни Ki-67, ни HER2. Содержательно определенного значения не существует – вопрос неприменим (не «не знаем», и не ноль).</p>
+<p>Что делать с такими ячейками, зависит от того, какую роль переменная играет в анализе.</p>
+<section id="sec-ki67-outcome" class="level3" data-number="3.5.1">
+<h3 data-number="3.5.1" class="anchored" data-anchor-id="sec-ki67-outcome"><span class="header-section-number">3.5.1</span> Ki-67 – зависимая переменная</h3>
+<p>Если это <strong>зависимая переменная</strong> – например, в исследовании мы сравниваем две схемы неоадъювантной терапии по Ki-67 в операционном материале. Полный патоморфологический ответ – интеркуррентное событие, как и смерть, только с противоположным знаком.</p>
+<p>Одним из разумных вариантов аналитической стратегии может быть создание композитной переменной, например, порядковой шкалы, на которой «опухоли нет» лучше любого значения Ki-67. Такого рода стратегии достаточно часто использовали во времена пандемии Covid-19, Фрэнк Харрелл был апологетом этих стратегий, и те, кому интересны детали анализа, могут обратиться к его блогу. Важно, что в РКИ мы можем получить ответ на вопрос обо всех рандомизированных: приводит ли схема лечения к лучшим состояниям.</p>
+<p><em>Principal stratum strategy</em> – эффект у тех, у кого опухоль осталась бы при любой схеме; требует тех же непроверяемых допущений, что и в случае смерти.</p>
+</section>
+<section id="sec-ki67-predictor" class="level3" data-number="3.5.2">
+<h3 data-number="3.5.2" class="anchored" data-anchor-id="sec-ki67-predictor"><span class="header-section-number">3.5.2</span> Ki-67 – независимая переменная</h3>
+<p>Если это <strong>независимая переменная</strong> – например, мы прогнозируем риск рецидива по Ki-67 остаточной опухоли. Пациенты с полным ответом – самая благоприятная группа, и отбрасывать их нельзя. Возможное решение – индикатор плюс мультипликативное взаимодействие:</p>
+<p><code>η = β₀ + β₁·T + β₂·T·Ki67</code>, где T = 1, если остаточная инвазивная опухоль есть</p>
+<p>При T = 0 слагаемое с Ki-67 обнуляется, поэтому Ki-67 там можно записать любой константой. β₂ описывает ассоциацию с Ki-67 только там, где он определен, β₁ – разницу между «опухоль есть» (при Ki-67 = 0) и «опухоли нет».</p>
+<p>Схожий аналитический подход существует и для пропусков, подпадающих под определение Little и Rubin, – missing indicator method, его мы обязательно обсудим.</p>
+<p>А вот Ki-67 = 0 без индикатора не годится – модель в таком случае предполагает, что прогноз при полном ответе такой же, как у опухоли с нулевой пролиферацией. Восполнять Ki-67 пациентам с полным ответом тоже нельзя: это значит «восстанавливать» несуществующую опухоль.</p>
+<p>Настоящие пропуски при этом тоже возможны: опухоль есть, но Ki-67 не измерили. Это уже обычный пропуск, подробно о методах – в следующих постах (включая случай, когда пропусками являются и Ki-67, и индикатор наличия опухоли). Важно только кодировать «нет опухоли» и «не измерено» по-разному.</p>
+<div class="tg-source">
+<p><a href="https://t.me/tabulated_stats/313">Пост от 01.12.2026</a></p>
+</div>
+</section>
+</section>
+<section id="sec-lod" class="level2" data-number="3.6">
+<h2 data-number="3.6" class="anchored" data-anchor-id="sec-lod"><span class="header-section-number">3.6</span> Концентрация вещества ниже предела обнаружения (LOD)</h2>
+<p>Концентрация существует и имеет осмысленное значение, которое мы не знаем. Но значение скрыто не полностью: мы знаем, что оно меньше предела обнаружения. Это цензурирование, нам известно не значение, а множество, в котором оно лежит. Little и Rubin рассматривают такие случаи вместе с пропусками и вводят для них аналог MAR – coarsened at random. Под определение этот случай попадает частично, и записать <code>NA</code> – значит выбросить информацию «значение ниже LOD».</p>
+<section id="sec-lod-measurement-error" class="level3" data-number="3.6.1">
+<h3 data-number="3.6.1" class="anchored" data-anchor-id="sec-lod-measurement-error"><span class="header-section-number">3.6.1</span> Пределы количественного определения и ошибки измерения</h3>
+<p>Когда мы разбирали этот пример на лекции, меня поправили: кроме предела обнаружения у метода есть еще пределы калибровки – нижний и верхний пределы количественного определения (LLOQ и ULOQ). Между LOD и LLOQ вещество обнаружено, но число, которое выдает прибор, ненадежно: значение существует и даже наблюдается, но с большой ошибкой. Так что за одной переменной может стоять сразу несколько ситуаций, и здесь возникает смежная проблема – ошибки измерения. Она родственна пропускам: истинное значение есть, но вместо него мы видим искаженную версию, и методы для нее во многом пересекаются (например, множественная импутация). Проблему ошибок измерения тоже часто упускают из виду, хотя последствия для выводов могут быть огромными: например, случайная ошибка (буквально шум, никак не связанный с самими значениями) в предикторе ослабляет оценку ассоциации с исходом (regression dilution), а в модели с несколькими переменными может сместить и другие коэффициенты, причем в любую сторону. Это отдельная большая тема.</p>
+</section>
+<section id="sec-lod-analysis" class="level3" data-number="3.6.2">
+<h3 data-number="3.6.2" class="anchored" data-anchor-id="sec-lod-analysis"><span class="header-section-number">3.6.2</span> Варианты анализа</h3>
+<p>Варианты анализа зависят от роли концентрации. Ниже предполагаем, что LOD известен, запись «&lt;LOD» задает интервал, а значения выше порога измерены без существенной ошибки. Сам порог и индикатор цензурирования нужно сохранять для каждого измерения.</p>
+<p>Если концентрация – <strong>зависимая переменная</strong>:</p>
+<ul>
+<li><em>Tobit-регрессия</em> – линейная регрессия с цензурированным исходом (возможно, после логарифмической трансформации); в R – <code>survival::survreg</code> с левосторонним цензурированием или <code>AER::tobit</code>.</li>
+<li><em>Cumulative probability models (CPM)</em> – обобщение модели пропорциональных шансов («порядковой регрессии») для количественных зависимых переменных (можно рассматривать и как регрессионное обобщение ранговых методов типа теста Манна – Уитни). Этот подход давно продвигает Харрелл. Все значения ниже LOD попадают в самую нижнюю категорию, и результат не зависит от того, каким числом их записать. Модель не без допущений, конечно, но о распределении за пределами обнаружения допущений нет (поэтому условное среднее оценить нельзя).</li>
+<li>Разные непараметрические или полупараметрические методы для цензурированных данных.</li>
+</ul>
+<p>Если концентрация – <strong>независимая переменная</strong>, все становится сильно сложнее, существуют подходы, практически полностью идентичные по своей сути методам анализа с пропусками. Я не буду их разбирать здесь и сейчас, но и вариации на тему full information maximum likelihood, и множественная импутация могут применяться в данной ситуации.</p>
+<p>Укажу только один подход: анализ наблюдений с измеренным X (complete-case analysis). При общем фиксированном LOD, если условная модель Y | X верна и ее параметры можно оценить по оставшимся данным, оценки коэффициентов состоятельны: отбор по предиктору сам по себе ничего не меняет. Цена – потеря точности.</p>
+<div class="tg-source">
+<p><a href="https://t.me/tabulated_stats/314">Пост от 01.12.2026</a></p>
+</div>
+</section>
+</section>
+</section>
+<section id="sec-potential-outcomes-strata" class="level1" data-number="4">
+<h1 data-number="4"><span class="header-section-number">4</span> Потенциальные исходы и главные страты</h1>
+<p>В <a href="#sec-poll-review">разборе опроса</a> я несколько раз опирался на понятия, которые толком не объяснил. Для hypothetical strategy нужное значение оказалось пропущенным потенциальным исходом – качеством жизни в мире, где лечение не прекращалось. Для principal stratum strategy эстимандом был эффект у always survivors, а саму страту задавали потенциальные исходы промежуточного события – пара (S(0), S(1)). Оба понятия – потенциальные исходы и главные страты (principal strata) – пришли из причинно-следственного вывода.</p>
+<section id="sec-po-caveats" class="level2" data-number="4.1">
+<h2 data-number="4.1" class="anchored" data-anchor-id="sec-po-caveats"><span class="header-section-number">4.1</span> Оговорки</h2>
+<p>Начну с оговорок:</p>
+<ol type="1">
+<li>У меня нет цели сделать содержательный обзор модели Неймана – Рубина и методов причинно-следственного вывода.</li>
+<li>Если все сказанное ниже о потенциальных исходах покажется странным и неестественным, знайте: вы не одиноки.</li>
+<li>Причинно-следственный вывод и анализ неполных данных вполне можно изучать по отдельности.</li>
+</ol>
+<p>Методы, о которых мы будем говорить, можно применять, ни разу не услышав о потенциальных исходах, а средний эффект интервенции – оценивать, не задумываясь, чем MAR отличается от MNAR.</p>
+<p>Различаются и задачи. Причинно-следственный вывод – это вывод об эффектах вмешательств, а методы для пропусков нужны для вывода о любом параметре, в том числе вовсе не каузальном – в описательной или прогностической задаче. Различается и устройство пропусков: в задаче причинно-следственного вывода оно простое и задано дизайном, а в реальной таблице пропуски разбросаны по многим переменным в сложных паттернах (о них поговорим уже скоро). Наконец, совместное распределение Y(0) и Y(1) не оценить никогда, а совместное распределение переменных с пропусками при MAR, как правило, оценить можно.</p>
+</section>
+<section id="sec-causal-missing-link" class="level2" data-number="4.2">
+<h2 data-number="4.2" class="anchored" data-anchor-id="sec-causal-missing-link"><span class="header-section-number">4.2</span> Что связывает две области</h2>
+<p>И все же между областями есть связь, и прежде всего концептуальная – на уровне того, как мы вообще получаем знание о ненаблюдаемом. В обеих областях интересующая нас величина определена на данных, которые не наблюдаются: на полных данных, включая пропущенные значения, или на полном наборе потенциальных исходов. Между ними и тем, что попало в таблицу, стоит механизм наблюдения – механизм возникновения пропусков в одном случае, механизм назначения интервенции в другом. Поэтому и рассуждение устроено одинаково:</p>
+<ul>
+<li>что мы хотим узнать, определяется до и независимо от того, что удалось наблюдать (эстиманд);</li>
+<li>что из этого можно узнать по наблюдаемым данным и при каких допущениях о механизме (идентификация);</li>
+<li>как это оценить (метод).</li>
+</ul>
+<p>Общий язык у областей не случаен: значительную его часть создал один человек. Rubin перенес модель потенциальных исходов Неймана на нерандомизированные исследования (1974), через два года сформулировал теорию механизмов пропусков (1976), а в 1978 году назвал игнорируемым (ignorable) механизм назначения лечения – тем же словом, что и механизм возникновения пропусков. Только в причинно-следственном выводе пропуск – неизбежность: увидеть у одного пациента оба исхода нельзя в принципе. Holland (1986) назвал это фундаментальной проблемой причинно-следственного вывода (fundamental problem of causal inference). Hernán и Robins в книжке «Causal Inference: What If» говорят об этом языком пропусков с первой главы: индивидуальный эффект не идентифицируется «because of missing data», а рандомизированный эксперимент, как и любое реальное исследование, порождает данные с пропущенными потенциальными исходами – рандомизация лишь гарантирует, что эти пропуски возникли случайно.</p>
+<p>Связь работает в обе стороны.</p>
+<p>Причинно-следственный вывод можно рассматривать как задачу о пропусках – об этом мы немного поговорим. Но и сам пропуск – результат причинного процесса: механизм пропусков описывает, <em>почему</em> значение не наблюдается, и MCAR, MAR и MNAR – утверждения о причинах пропусков. У Mohan и Pearl механизм пропуска становится отдельным узлом графа, и такую репрезентацию механизмов пропусков (MCAR, MAR и MNAR) мы обязательно рассмотрим. У Hernán и Robins пропуск исхода – частный случай selection bias, точнее частная причина collider stratification bias.</p>
+<div class="tg-source">
+<p><a href="https://t.me/tabulated_stats/315">Пост от 02.12.2026</a></p>
+</div>
+</section>
+<section id="sec-potential-outcomes" class="level2" data-number="4.3">
+<h2 data-number="4.3" class="anchored" data-anchor-id="sec-potential-outcomes"><span class="header-section-number">4.3</span> Потенциальные исходы: причинно-следственный вывод как задача о пропусках</h2>
+<p>Модель потенциальных исходов (Neyman, 1923; Rubin, 1974) начинается с вопроса, что вообще значит «интервенция оказывает воздействие». Для конкретного пациента это значит, что его исход при лечении отличается от исхода, который был бы у него без лечения. Чтобы так рассуждать, нужно держать в голове оба исхода сразу, хотя в любом исследовании у пациента можно увидеть только один из них.</p>
+<p>Пусть A – назначенное лечение (0 или 1). У каждого пациента i два потенциальных исхода: Yᵢ(1) – если он получит лечение 1, и Yᵢ(0) – если получит 0. Индивидуальный эффект – Yᵢ(1) − Yᵢ(0), средний – E[Y(1) − Y(0)]. Увидеть мы можем только один из исходов:</p>
+<p><code>Yᵢᵒᵇˢ = Aᵢ·Yᵢ(1) + (1 − Aᵢ)·Yᵢ(0)</code></p>
+<p><code>Yᵢᵐⁱˢ = (1 − Aᵢ)·Yᵢ(1) + Aᵢ·Yᵢ(0)</code></p>
+<p><img src="images/tg-317.png" class="img-fluid" alt="Таблица потенциальных исходов для четырех пациентов: у каждого наблюдается только один из Y(0) и Y(1), второй и индивидуальный эффект пропущены"></p>
+<p>В таблице i – индекс пациента, A – назначенное лечение, Y(0) и Y(1) – потенциальные исходы. Синим отмечено то, что наблюдается, «?» – пропуск: значение существует, но не наблюдается. Пациенты 1 и 3 получили лечение 1, поэтому мы видим их Y(1), а Y(0) пропущен. У пациентов 2 и 4 наоборот. Индивидуальный эффект равен Y(1) − Y(0), поэтому пропущен у всех.</p>
+<p>Важно, что оба потенциальных исхода фиксированы еще до назначения лечения. Yᵢ(0) и Yᵢ(1) – свойства пациента, такие же, как его возраст или тяжесть болезни на момент рандомизации. Назначение их не создает и не меняет, а лишь определяет, какой из них станет наблюдаемым. Imbens и Rubin говорят, что каждый потенциальный исход «a priori observable», но «a posteriori, that is, once a treatment is applied, at most one potential outcome can be observed».</p>
+<p>В РКИ наблюдаемый исход Y зависит от интервенции – ради этого исследование и проводят, а потенциальные исходы существовали до назначения, и рандомизация делает назначение независимым от них, <code>A ⫫ (Y(0), Y(1))</code>.</p>
+<section id="sec-assignment-mechanism" class="level3" data-number="4.3.1">
+<h3 data-number="4.3.1" class="anchored" data-anchor-id="sec-assignment-mechanism"><span class="header-section-number">4.3.1</span> Назначение лечения как механизм пропусков</h3>
+<p>Таблица пар (Yᵢ(0), Yᵢ(1)) – полные данные, и в каждой ее строке одна ячейка пропущена. Imbens и Rubin пишут об этом уже в предисловии к своей книге: «Causal inference is therefore fundamentally a missing data problem». Роль механизма пропусков играет механизм назначения лечения. При полной рандомизации вероятность назначения не зависит ни от каких исходов: по сути это MCAR, причем известный по дизайну.</p>
+<p>У Hernán и Robins приводится такая параллель:</p>
+<p>Если A = 1, пропущен Y(0), если A = 0 – Y(1).</p>
+<p>При простой рандомизации <code>Pr[A = a | L, Y(0), Y(1)] = Pr[A = a]</code> – это MCAR.</p>
+<p>При рандомизации внутри ковариаты L <code>Pr[A = a | L, Y(0), Y(1)] = Pr[A = a | L]</code> – это MAR: назначение зависит только от того, что наблюдается. Допущение об отсутствии неизмеренных конфаундеров в наблюдательном исследовании – это допущение, что данные устроены так, как будто такая рандомизация была, то есть MAR для потенциальных исходов. Если бы мы могли восполнить Yᵐⁱˢ, мы бы «знали» все потенциальные исходы, а значит, и любой причинный эффект.</p>
+<p>Важная деталь классической формулировки Неймана: потенциальные исходы в ней не только фиксированы до назначения, но и вовсе не случайны. Таблица пар (Yᵢ(0), Yᵢ(1)) – просто набор чисел, которые нам неизвестны. Случайно только одно – назначение лечения A, а оно лишь определяет, какую из двух ячеек в строке мы увидим. На языке пропусков это значит, что значения полных данных фиксированы, а случаен только механизм пропусков, и этот механизм известен, потому что его задал исследователь.</p>
+<div class="tg-source">
+<p>Посты от 02.12.2026: <a href="https://t.me/tabulated_stats/316">316</a>, <a href="https://t.me/tabulated_stats/317">317</a>, <a href="https://t.me/tabulated_stats/318">318</a>, <a href="https://t.me/tabulated_stats/319">319</a></p>
+</div>
+</section>
+</section>
+<section id="sec-hypothetical-estimands" class="level2" data-number="4.4">
+<h2 data-number="4.4" class="anchored" data-anchor-id="sec-hypothetical-estimands"><span class="header-section-number">4.4</span> Гипотетические эстиманды – тоже пропуски</h2>
+<p>Гипотетический эстиманд из ICH E9(R1) – это потенциальный исход в мире, где интеркуррентное событие предотвращено. У тех, у кого событие произошло, этот исход не наблюдается, то есть пропущен.</p>
+<p><a href="https://www.tandfonline.com/doi/full/10.1080/19466315.2022.2081599">Джонатан Бартлетт с коллегами</a> рассматривают аналогии между методами для пропусков и методами причинно-следственного вывода: смешанные модели и множественная импутация при MAR – это определенные реализации g-формулы, а взвешивание по обратной вероятности наблюдения – аналог взвешивания по обратной вероятности интервенции (IPTW). Совпадают и предпосылки: недостающие гипотетические исходы MAR, если учтены все общие причины интеркуррентного события и исхода, – это то же, что отсутствие неизмеренных конфаундеров. Авторы поэтому называют фреймворк эстимандов ICH и причинно-следственный вывод «complementary not competing paradigms»: первая дает описательный язык для формулировки вопроса, второй – точное определение эстиманда и явные допущения.</p>
+<div class="tg-source">
+<p><a href="https://t.me/tabulated_stats/320">Пост от 02.12.2026</a></p>
+</div>
+</section>
+<section id="sec-principal-strata" class="level2" data-number="4.5">
+<h2 data-number="4.5" class="anchored" data-anchor-id="sec-principal-strata"><span class="header-section-number">4.5</span> Смерть и главные страты</h2>
+<p>Добавим S(a): выжил бы пациент к визиту при лечении a.</p>
+<p>Если S(a) = 0, то Y(a) не пропущено, а не определено.</p>
+<p>Качество жизни умерших мы пропуском не считаем, а выживаемость при лечении, которое пациент <strong>не</strong> получал, – считаем, хотя наблюдать ее нельзя в принципе: S(1 − A) существует, просто не наблюдается.</p>
+<p>По паре (S(0), S(1)) пациентов делят на четыре главные страты (principal strata).</p>
+<p>В терминах Харрелла: always survivors – выжил бы при любом лечении, saved – спасен лечением, killed – погиб бы из-за лечения; четвертая – never survivors, не выжил бы ни при каком.</p>
+<p>Важно, что главные страты сами определяются потенциальными исходами – только не основного исхода Y, а промежуточного события S. Поэтому принадлежность к страте не зависит от назначенного лечения и ведет себя как характеристика пациента до рандомизации, а сравнение Y(1) и Y(0) внутри страты – настоящий причинный эффект (principal effect).</p>
+<p>Фактическое выживание S = S(A) от лечения зависит, и подгруппа выживших – не страта, а смесь страт; ICH E9(R1) прямо требует различать principal stratification и подгруппы по фактически наступившим событиям. Принадлежность к страте при этом всегда частично пропущена: у пациента мы знаем только S при назначенном лечении.</p>
+<p><img src="images/tg-322.png" class="img-fluid" alt="Таблица потенциальных исходов с выживанием S(0), S(1) и качеством жизни Y(0), Y(1) для четырех пациентов и возможные главные страты каждого"></p>
+<p>В этой таблице к потенциальным исходам добавлено выживание.</p>
+<p>S(a) – выжил бы пациент к визиту при лечении a (1 – да, 0 – нет), Y(a) – качество жизни на визите при лечении a. Синий цвет и «?» значат то же, что и раньше: наблюдается и пропущено. Новое обозначение «*» – значение не определено, потому что пациент умер до визита. У каждого пациента мы видим только A, S(A) и, если он дожил до визита, Y(A).</p>
+<p>Пациент 1 получил лечение 1 и дожил до визита: S(1) = 1, Y(1) = 62. Выжил бы он без лечения, неизвестно, поэтому S(0) – «?». Отсюда «?/*» в ячейке Y(0): если S(0) = 1, качество жизни без лечения существует и пропущено, а если S(0) = 0, оно не определено.</p>
+<p>Какой из двух случаев верен, зависит от ненаблюдаемого S(1 − A). О главной страте пациента 1 мы знаем только половину: (S(0), S(1)) – это (1, 1) или (0, 1). Пациент 3 тоже получил лечение 1, но умер до визита: Y(1) не определено, а Y(0) – пропуск или «не определено», смотря по S(0). Пациенты 2 и 4 – зеркальные случаи в контрольной группе.</p>
+<p><img src="images/tg-323.png" class="img-fluid" alt="Четыре главные страты по паре (S(0), S(1)): always survivors, killed, saved, never survivors"></p>
+<p>Строки этой таблицы – выжил бы пациент без лечения (S(0)), столбцы – выжил бы при лечении (S(1)). У always survivors определены оба исхода, Y(0) и Y(1). У killed определен только Y(0), у saved – только Y(1), у never survivors Y не определен ни при каком лечении. Сравнить Y(1) и Y(0) у одних и тех же людей можно, таким образом, только в одной страте – always survivors.</p>
+<div class="tg-source">
+<p>Посты от 02.12.2026: <a href="https://t.me/tabulated_stats/321">321</a>, <a href="https://t.me/tabulated_stats/322">322</a>, <a href="https://t.me/tabulated_stats/323">323</a></p>
+</div>
+</section>
+<section id="sec-sace" class="level2" data-number="4.6">
+<h2 data-number="4.6" class="anchored" data-anchor-id="sec-sace"><span class="header-section-number">4.6</span> Survivor comparison и SACE</h2>
+<p>При рандомизации survivor comparison равно</p>
+<p><code>E[Y | A=1, S=1] − E[Y | A=0, S=1] = E[Y(1) | S(1)=1] − E[Y(0) | S(0)=1]</code></p>
+<p>Слева – always survivors плюс saved, справа – always survivors плюс killed. Это разные люди, как в симуляции Харрелла. Корректно определенный эффект – внутри одной страты:</p>
+<p><code>SACE = E[Y(1) − Y(0) | S(0) = S(1) = 1]</code></p>
+<p>Little и Rubin описывают его оценивание как работу с пропусками: восполнить статус выживания при неполученном лечении, а затем качество жизни при неполученном лечении в страте always survivors. Качество жизни умерших восполнять не нужно.</p>
+<p>Есть терминологическая ловушка: survivor average causal effect – эффект не у выживших, а у тех, кто выжил бы при любом лечении.</p>
+<div class="tg-source">
+<p><a href="https://t.me/tabulated_stats/324">Пост от 02.12.2026</a></p>
+</div>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Уведомление
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Завтра мы начнем разбирать проблему пропущенных значений предметно.</p>
+<p>Все, что было сегодня, не является обязательным для рассмотрения нашей темы 😊</p>
+</div>
+</div>
+<div class="tg-source">
+<p><a href="https://t.me/tabulated_stats/325">Пост от 02.12.2026</a></p>
+</div>
+</section>
+</section>
+<section id="sec-scorad" class="level1" data-number="5">
+<h1 data-number="5"><span class="header-section-number">5</span> Четыре стратегии для смерти на реальном РКИ</h1>
+<p>Стратегии для смерти мы обсуждали на условных примерах.</p>
+<p><a href="https://doi.org/10.1177/17407745251360645">Pham, Kahan, Lopes, Rashid, Hoskin и White</a> взяли одно завершенное РКИ и один исход и оценили эффект четыре раза – по одному на каждую стратегию для смерти из ICH E9(R1).</p>
+<p>Для каждой стратегии они показывают, какими методами можно оценить эстиманд, на какие допущения эти методы полагаются и как в рамках каждой стратегии обрабатывать настоящие пропуски – пропущенные визиты и выбывание.</p>
+<p>«Aligning estimators with estimands»: ICH E9(R1) addendum on estimands требует, чтобы метод оценивания соответствовал эстиманду, но не говорит, какие методы каким эстимандам соответствуют.</p>
+<p>Среди авторов – Brennan Kahan, автор BMJ-праймера по ICH E9(R1), на который я ссылался в <a href="#sec-missed-visit">разборе опроса</a>, Ian White, один из авторов <a href="https://pubmed.ncbi.nlm.nih.gov/21225900/">практического руководства по MICE</a>, и Peter Hoskin, первый автор основной публикации самого исследования.</p>
+<section id="sec-truncation-by-death" class="level2" data-number="5.1">
+<h2 data-number="5.1" class="anchored" data-anchor-id="sec-truncation-by-death"><span class="header-section-number">5.1</span> Значения после смерти и пропуски</h2>
+<p>Главное разграничение статьи – то же, на котором держался разбор примера из опроса:</p>
+<blockquote class="blockquote">
+<p>«Data truncated by death are different from missing data… The former are undefined after death and must be considered when defining the estimand, while the latter exist but are not observed and need to be addressed in statistical analysis».</p>
+</blockquote>
+<p>Значения после смерти не определены, и с ними разбираются на уровне эстиманда. Пропуски существуют, но не наблюдаются, и с ними разбираются на уровне анализа. По сути это определение Little и Rubin, сказанное на языке ICH.</p>
+</section>
+<section id="sec-cro-review" class="level2" data-number="5.2">
+<h2 data-number="5.2" class="anchored" data-anchor-id="sec-cro-review"><span class="header-section-number">5.2</span> Обзор Cro и соавторов</h2>
+<p>Почему это не очевидная вещь, авторы показывают на <a href="https://doi.org/10.1136/bmj-2022-070146">систематическом обзоре Cro и соавторов</a>. Из 255 РКИ, опубликованных в 2020 году в ведущих общемедицинских журналах, способ обработки интеркуррентных событий удалось понять меньше чем в половине (125). Смерть оказалась событием, стратегию анализа которого чаще всего понять было невозможно: нередко умерших просто исключали из анализа, а такой анализ не отвечает ни на какой четко сформулированный вопрос. А из 24 исследований, где часть пациентов умерла, 19 оценивали эффект в гипотетическом мире, где пациенты не умирали вовсе.</p>
+</section>
+<section id="sec-scorad-trial" class="level2" data-number="5.3">
+<h2 data-number="5.3" class="anchored" data-anchor-id="sec-scorad-trial"><span class="header-section-number">5.3</span> Исследование SCORAD</h2>
+<p>Исследование SCORAD – это просто пример. Его первичный исход, способность к передвижению на 8-й неделе, в <a href="https://doi.org/10.1001/jama.2019.17913">основной публикации</a> проанализирован у 342 из 686 рандомизированных: 255 пациентов умерли до оценки на 8-й неделе. Это survivor comparison из <a href="#sec-sace">разбора</a> – сравнение тех, кто дожил и пришел на оценку. Справедливости ради: исследование начиналось в 2008 году, а ICH E9(R1) вышел в 2019.</p>
+<div class="tg-source">
+<p><a href="https://t.me/tabulated_stats/326">Пост от 03.12.2026</a></p>
+</div>
+</section>
+</section>
+<section id="sec-definition-sources" class="level1" data-number="6">
+<h1 data-number="6"><span class="header-section-number">6</span> Определение пропуска и основные источники</h1>
+<p>Теперь переходим к проблеме пропусков.</p>
+<p>Мы будем отталкиваться от определения Little и Rubin в «Statistical Analysis with Missing Data»:</p>
+<blockquote class="blockquote">
+<p><em>Пропущенные данные – это ненаблюдаемые значения, которые имели бы содержательный смысл для анализа, если бы наблюдались; иными словами, за пропуском скрывается осмысленное значение.</em></p>
+</blockquote>
+<section id="sec-sources" class="level2" data-number="6.1">
+<h2 data-number="6.1" class="anchored" data-anchor-id="sec-sources"><span class="header-section-number">6.1</span> Основные источники</h2>
+<p>Я уже <a href="https://t.me/tabulated_stats/75">писал</a>, что вменяемые материалы по анализу неполных данных найти трудно. Ниже четыре источника, на которые опираются курс и эта серия постов. Я разделил их на вводные и более сложные, но это не объективный рейтинг, а мой опыт: две книги из второй группы мне самому даются очень и очень трудно.</p>
+<section id="sec-sources-introductory" class="level3" data-number="6.1.1">
+<h3 data-number="6.1.1" class="anchored" data-anchor-id="sec-sources-introductory"><span class="header-section-number">6.1.1</span> Вводные материалы</h3>
+<section id="sec-enders" class="level4">
+<h4 class="anchored" data-anchor-id="sec-enders">Enders. Applied Missing Data Analysis</h4>
+<p>Craig K. Enders. <em>Applied Missing Data Analysis</em>. 2-е изд. Guilford Press, 2022.</p>
+<p>Начинается с паттернов и механизмов пропусков, вспомогательных переменных, ad hoc методов и даже дизайнов с запланированными пропусками (planned missingness). Затем последовательно разбирает метод максимального правдоподобия – сначала для полных данных, потом с пропусками, – байесовское оценивание, множественную импутацию, иерархические данные с пропусками и модели для MNAR.</p>
+<p>Примеры – из психологии и социальных наук, но переносятся на биомедицину без труда.</p>
+<p>У книги есть <a href="https://www.appliedmissingdata.com/">сайт</a>, а Jonathan Templin <a href="https://www.youtube.com/playlist?list=PLSmMs4UgmSMgYbH3ryj-BTk7F7WWbgWPO">ведет по ней курс</a> с примерами на R.</p>
+</section>
+<section id="sec-fimd" class="level4">
+<h4 class="anchored" data-anchor-id="sec-fimd">van Buuren. Flexible Imputation of Missing Data</h4>
+<p>Stef van Buuren. <em>Flexible Imputation of Missing Data</em>. 2-е изд. Chapman &amp; Hall/CRC, 2018.</p>
+<p>Автор пакета <code>mice</code>. Книга – о множественной импутации, прежде всего методом последовательных условных моделей (fully conditional specification, FCS), в частности с использованием алгоритма MICE.</p>
+<p>Книга очень утилитарная: как строить модель импутации, какие переменные в нее включать и т. д.</p>
+<p>Книга <a href="https://stefvanbuuren.name/fimd/">бесплатно доступна онлайн</a>.</p>
+</section>
+</section>
+<section id="sec-sources-advanced" class="level3" data-number="6.1.2">
+<h3 data-number="6.1.2" class="anchored" data-anchor-id="sec-sources-advanced"><span class="header-section-number">6.1.2</span> Более сложные книги</h3>
+<section id="sec-little-rubin" class="level4">
+<h4 class="anchored" data-anchor-id="sec-little-rubin">Little, Rubin. Statistical Analysis with Missing Data</h4>
+<p>Roderick J. A. Little, Donald B. Rubin. <em>Statistical Analysis with Missing Data</em>. 3-е изд. Wiley, 2020.</p>
+<p>Книга авторов самой теории. Отсюда определение пропуска, с которого началась эта серия. Книга плотная и формальная, предполагает уверенное владение математической статистикой.</p>
+<p>Философия авторов – «calibrated Bayes»: байесовский вывод с моделями, которые имеют хорошие фриквентистские свойства (это нам может пригодиться при разборе множественной импутации).</p>
+</section>
+<section id="sec-carpenter" class="level4">
+<h4 class="anchored" data-anchor-id="sec-carpenter">Carpenter et al.&nbsp;Multiple Imputation and its Application</h4>
+<p>James R. Carpenter, Jonathan W. Bartlett, Tim P. Morris, Angela M. Wood, Matteo Quartagno, Michael G. Kenward. <em>Multiple Imputation and its Application</em>. 2-е изд. Wiley, 2023.</p>
+<p>Всесторонний и довольно формальный обзор множественной импутации. В книге, в частности, рассматриваются теория множественной импутации, нелинейные ассоциации, анализ выживаемости, разработка и валидация прогностических моделей, анализ чувствительности.</p>
+<p>Примеры – из медицины и социальных наук, в каждой главе есть упражнения. Книга особенно полезна для клинических исследований, но написана сжато и многое предполагает известным.</p>
+<p>Двое из соавторов ведут блоги, которые я уже цитировал в этой серии: <a href="https://thestatsgeek.com/">The Stats Geek Jonathan Bartlett</a> и <a href="https://tpmorris.substack.com/">Tim Morris</a>.</p>
+<div class="tg-source">
+<p><a href="https://t.me/tabulated_stats/327">Пост от 03.12.2026</a></p>
+</div>
+</section>
+</section>
+</section>
+</section>
+<section id="sec-analysis-goal" class="level1" data-number="7">
+<h1 data-number="7"><span class="header-section-number">7</span> Цель анализа определяет средства</h1>
+<p>Суть предыдущих постов сводится к одному: что считать пропуском, зависит от того, <strong>что мы хотим оценить</strong>.</p>
+<p>Пора сформулировать цель явно.</p>
+<p>Сразу главное: мы <strong>не</strong> ставим задачу как «решить проблему пропусков» per se. Задача – ответить на исследовательский вопрос, то есть сделать вывод о параметрах интереса, при условии что часть данных не наблюдается. Пропуски – препятствие на пути к ответу, а методы работы с ними – средство, а не цель. Поэтому и качество метода оценивается не по тому, насколько хорошо он «закрыл дыры» в таблице, а по тому, насколько хорошо он отвечает на поставленный вопрос.</p>
+<section id="sec-estimator-properties" class="level2" data-number="7.1">
+<h2 data-number="7.1" class="anchored" data-anchor-id="sec-estimator-properties"><span class="header-section-number">7.1</span> Субстантивная модель и свойства метода</h2>
+<p>Есть модель f(Y | θ), которую мы далее будем называть субстантивной моделью, и параметры интереса θ, например, среднее, стандартное отклонение, коэффициент корреляции, регрессионные коэффициенты, эффект лечения.</p>
+<p>Мы исходим из того, что будь данные полными, у нас был бы метод, с помощью которого мы могли бы получить оценку θ̂ и который позволил бы нам строить выводы о θ с учетом неопределенности процедуры оценивания.</p>
+<p>Обычно от таких методов мы ожидаем некоторые свойства, например:</p>
+<ul>
+<li>состоятельность (мы ожидаем, что при увеличении количества наблюдений сильные отклонения θ̂ от θ будут встречаться все реже и реже);</li>
+<li>несмещенность (мы ожидаем, что при повторении всей процедуры выборочного оценивания мы не будем ошибаться хотя бы в среднем или среднее θ̂ будет равно θ);</li>
+<li>эффективность (мы ожидаем, что вариабельность θ̂ из-за оценивания на выборке конечного размера будет как можно меньше);</li>
+<li>валидная оценка неопределенности: интервальные оценки накрывают θ в 95% повторных выборок, тестовые процедуры соблюдают заявленную α.</li>
+</ul>
+</section>
+<section id="sec-same-goal" class="level2" data-number="7.2">
+<h2 data-number="7.2" class="anchored" data-anchor-id="sec-same-goal"><span class="header-section-number">7.2</span> С пропусками цель та же</h2>
+<p><strong>С пропусками цель та же – вывод о θ</strong>, но мы будем его делать по наблюдаемым неполным данным, а это значит, что от метода мы должны ожидать тех же свойств.</p>
+<p>Восстановить каждую пропущенную ячейку как можно точнее – не цель. Более того, такая постановка задачи будет этой цели мешать (мы обязательно увидим это позже).</p>
+</section>
+<section id="sec-imputation-not-prediction" class="level2" data-number="7.3">
+<h2 data-number="7.3" class="anchored" data-anchor-id="sec-imputation-not-prediction"><span class="header-section-number">7.3</span> Импутация – не предсказание</h2>
+<p>Лучшее в смысле среднеквадратичной ошибки предсказание пропущенного Y – условное среднее E[Y | X]. Но по формуле полной дисперсии</p>
+<p><code>Var(Y) = E[Var(Y | X)] + Var(E[Y | X])</code></p>
+<ul>
+<li>первое слагаемое – средний разброс <code>Y</code> внутри групп или условий, заданных <code>X</code>;</li>
+<li>второе слагаемое – разброс средних значений <code>Y</code> между группами или значениями <code>X</code>.</li>
+</ul>
+<p>Подставив предсказание в пустую ячейку, мы теряем первое слагаемое. Восполненные значения разбросаны меньше реальных. У van Buuren в Flexible Imputation of Missing Data этому посвящен раздел «<a href="https://stefvanbuuren.name/fimd/sec-true.html">Imputation is not prediction</a>»: метод с наименьшей RMSE – плохой метод импутации.</p>
+<div class="tg-source">
+<p><a href="https://t.me/tabulated_stats/328">Пост от 03.12.2026</a></p>
+</div>
+</section>
+<section id="sec-missforest" class="level2" data-number="7.4">
+<h2 data-number="7.4" class="anchored" data-anchor-id="sec-missforest"><span class="header-section-number">7.4</span> missForest: правильный ответ на другой вопрос</h2>
+<p>Для примера возьмем пакет <code>missForest</code> (<a href="https://academic.oup.com/bioinformatics/article/28/1/112/219101">Stekhoven и Bühlmann, 2012</a>).</p>
+<p>Мотивация авторов: многие методы анализа требуют полных данных, а импутация, по их словам, «offers a solution to this problem».</p>
+<p>Это как раз постановка задачи как решения проблемы пропусков per se: цель – получить полную таблицу.</p>
+<p>missForest работает с переменными разных типов и не требует допущений о распределениях. Качество авторы проверяют так: из полных наборов данных случайно удаляют 10–30% значений, восполняют и сравнивают с истинными значениями для количественных переменных по <code>NRMSE = √( mean((X_true − X_imp)²) / var(X_true) )</code>, а для категориальных переменных – по доле неверно восполненных (PFC).</p>
+<p>По этим критериям missForest обходит KNN и MICE.</p>
+<p>С точки зрения цели анализа к этой постановке есть вопросы.</p>
+<ol type="1">
+<li>NRMSE и PFC измеряют точность предсказания, а не смещение и покрытие для θ. Это ровно тот критерий, который, по van Buuren, поощряет плохую импутацию.</li>
+<li>В аннотации сказано, что усреднение по многим деревьям «intrinsically constitutes a multiple imputation scheme». В смысле Рубина это не так. Множественная импутация, которую мы будем подробно разбирать, – это несколько случайных выборок из предсказательного распределения Yᵐⁱˢ, и разброс между ними B входит в общую дисперсию T = Ū + (1 + 1/m)·B. Среднее по деревьям дает одно число на ячейку, то есть B = 0.</li>
+<li>Проверка проводилась только при MCAR – самом доброкачественном и нереалистичном механизме.</li>
+<li>С MICE сравнивали по точности предсказаний, хотя авторы сами оговаривают, что MICE «is not mainly intended for simple missing value imputation».</li>
+</ol>
+<p>Что это значит на практике с точки зрения сформулированной нами задачи, мы скоро очень хорошо увидим на симуляциях. Мы увидим, что «method yielding the lowest RMSE is bad for imputation» даже при MCAR.</p>
+<section id="sec-different-tasks" class="level3" data-number="7.4.1">
+<h3 data-number="7.4.1" class="anchored" data-anchor-id="sec-different-tasks"><span class="header-section-number">7.4.1</span> Важная оговорка: задачи бывают разными</h3>
+<p>Сам по себе этот разбор не делает missForest невалидным методом. Он хорошо решает задачу, которую поставили авторы, – как можно более точно заполнить ячейки. Метод нельзя оценивать в отрыве от задачи. Поэтому сначала формулируем свою задачу – и только потом выбираем метод.</p>
+<div class="tg-source">
+<p><a href="https://t.me/tabulated_stats/329">Пост от 03.12.2026</a></p>
+</div>
+</section>
+</section>
+</section>
+<section id="sec-summary" class="level1" data-number="8">
+<h1 data-number="8"><span class="header-section-number">8</span> Подведем итог</h1>
+<p>Прежде чем переходить к паттернам и механизмам пропусков и методам анализа, соберу в одном месте то, на чем будет держаться эта серия постов, а также сделаю несколько важных уточнений.</p>
+<section id="sec-prerequisites" class="level2" data-number="8.1">
+<h2 data-number="8.1" class="anchored" data-anchor-id="sec-prerequisites"><span class="header-section-number">8.1</span> Пререквизиты</h2>
+<p>С этого поста в серии будут появляться формулы, которые нужны для понимания происходящего. Чтобы их читать, нужно понимать, что такое случайная величина и ее реализация, а также что такое совместное, маргинальное и условное распределение. Остальной теоретический минимум, необходимый для работы, мы введем отдельно.</p>
+</section>
+<section id="sec-missing-definition" class="level2" data-number="8.2">
+<h2 data-number="8.2" class="anchored" data-anchor-id="sec-missing-definition"><span class="header-section-number">8.2</span> Что такое пропуск</h2>
+<p>Пропущенные данные – это ненаблюдаемые значения, которые имели бы содержательный смысл для анализа, если бы наблюдались (Little и Rubin, Definition 1.1).</p>
+<p>Значение должно существовать, и оно должно быть нужно для нашего анализа.</p>
+<p>Из <a href="#sec-poll-review">разбора опроса</a> и постов о <a href="#sec-potential-outcomes-strata">потенциальных исходах</a> следует главное: пропуск – это не свойство ячейки самой по себе, а свойство ячейки по отношению к вопросу.</p>
+<p>Качество жизни пациента, который не пришел на визит, – пропуск. Качество жизни пациента, умершего до визита, – не пропуск, а неопределенное значение, и решать, что с ним делать, нужно при формулировке эстиманда, а не на этапе анализа. А исход при лечении, которого пациент не получал, – пропуск, за ним кроется осмысленное значение, хотя наблюдать его нельзя в принципе.</p>
+<p>Поэтому сначала формулируем вопрос, и только потом решаем, что является пропуском.</p>
+</section>
+<section id="sec-what-we-want" class="level2" data-number="8.3">
+<h2 data-number="8.3" class="anchored" data-anchor-id="sec-what-we-want"><span class="header-section-number">8.3</span> Чего мы хотим</h2>
+<p>Цель – не заполнить таблицу, а ответить на исследовательский вопрос: сделать вывод о параметрах интереса с учетом того, что у нас имеются только неполные данные (данные, в которых есть пропуски). От метода мы ждем тех же свойств, что и при полных данных. Как можно более точно восстановить пропущенную ячейку – не является целью, наоборот, такая постановка задачи может помешать ее достижению.</p>
+</section>
+<section id="sec-inside-model" class="level2" data-number="8.4">
+<h2 data-number="8.4" class="anchored" data-anchor-id="sec-inside-model"><span class="header-section-number">8.4</span> Что находится внутри <span class="math inline">\(f(Y \mid \theta)\)</span></h2>
+<p>В посте о <a href="#sec-analysis-goal">цели анализа</a> я записал модель <span class="math inline">\(f(Y \mid \theta)\)</span> и назвал <span class="math inline">\(\theta\)</span> параметрами интереса. Это упрощение.</p>
+<p><span class="math inline">\(f(Y \mid \theta)\)</span> – модель полных данных (complete data): совместное распределение всех переменных, необходимых для оценки параметров интереса, при условии, что пропусков нет. <span class="math inline">\(\theta\)</span> – все параметры этой модели. На исследовательский вопрос обычно отвечает только часть из них.</p>
+<p><span class="math inline">\(Y\)</span> здесь – вся таблица данных, которую мы можем получить, а ее строка <span class="math inline">\(y^{(i)}\)</span> – значения переменных у <span class="math inline">\(i\)</span>-го пациента.</p>
+<p>Здесь и дальше номер наблюдения буду указывать верхним индексом в скобках, а нижний индекс оставляю для других целей. Пациентов в большинстве случаев мы будем считать независимыми, в этих случаях модель достаточно записать для одного пациента.</p>
+<section id="sec-rct-example" class="level3" data-number="8.4.1">
+<h3 data-number="8.4.1" class="anchored" data-anchor-id="sec-rct-example"><span class="header-section-number">8.4.1</span> Пример</h3>
+<p>РКИ, в котором мы оцениваем эффект антигипертензивного препарата. <span class="math inline">\(A\)</span> – индикатор группы (1 – препарат, 0 – контроль), <span class="math inline">\(Y_0\)</span> – САД до рандомизации, <span class="math inline">\(Y_{12}\)</span> – САД на 12-й неделе; у <span class="math inline">\(i\)</span>-го пациента это <span class="math inline">\(A^{(i)}\)</span>, <span class="math inline">\(Y_0^{(i)}\)</span> и <span class="math inline">\(Y_{12}^{(i)}\)</span>. Вопрос – эффект препарата на САД через 12 недель.</p>
+<p><strong>Субстантивная модель</strong> – та модель, параметры которой мы бы хотели оценить при наличии полных данных:</p>
+<p><span class="math display">\[
+Y_{12}^{(i)} = \beta_0 + \beta_1 A^{(i)} + \beta_2 Y_0^{(i)} + \varepsilon^{(i)}, \qquad \varepsilon^{(i)} \sim \mathcal{N}(0, \sigma^2)
+\]</span></p>
+<p>Ошибки <span class="math inline">\(\varepsilon^{(i)}\)</span> независимы между пациентами. Параметров в модели четыре, а на вопрос отвечает только один – <span class="math inline">\(\beta_1\)</span>. Остальные параметры мы называем nuisance parameters (<a href="https://ru.wikipedia.org/wiki/%D0%9C%D0%B5%D1%88%D0%B0%D1%8E%D1%89%D0%B8%D0%B9_%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80">мешающие параметры</a>, я не в восторге от русскоязычного перевода): без них субстантивную модель не записать и <span class="math inline">\(\beta_1\)</span> не оценить, но сами по себе они нас не интересуют:</p>
+<p><span class="math display">\[
+\theta = (\beta_1, \eta), \qquad \eta = (\beta_0, \beta_2, \sigma^2)
+\]</span></p>
+<p>Требования к методу (состоятельность, несмещенность, эффективность и т. п.) мы обычно относим к <span class="math inline">\(\beta_1\)</span>. Мешающие параметры мы оцениваем постольку, поскольку без них не получить оценку <span class="math inline">\(\beta_1\)</span>, обладающую необходимыми свойствами.</p>
+</section>
+<section id="sec-conditional-model" class="level3" data-number="8.4.2">
+<h3 data-number="8.4.2" class="anchored" data-anchor-id="sec-conditional-model"><span class="header-section-number">8.4.2</span> Субстантивная модель – условная</h3>
+<p>Модель выше описывает распределение <span class="math inline">\(Y_{12}\)</span> при заданных <span class="math inline">\(A\)</span> и <span class="math inline">\(Y_0\)</span> и ничего не говорит о том, как распределены сами <span class="math inline">\(A\)</span> и <span class="math inline">\(Y_0\)</span>. В биостатистике это обычная практика: в регрессионных моделях мы, как правило, не накладываем допущений о распределении предикторов. Формально это опирается на разложение (факторизацию) совместного распределения на маргинальное и условное:</p>
+<p><span class="math display">\[
+f(Y_{12}, A, Y_0 \mid \beta, \sigma^2, \phi) = f(Y_{12} \mid A, Y_0, \beta, \sigma^2)\, f(A, Y_0 \mid \phi)
+\]</span></p>
+<p>Второй множитель описывает совместное распределение предикторов. Если его параметры <span class="math inline">\(\phi\)</span> не связаны с <span class="math inline">\(\beta\)</span> и <span class="math inline">\(\sigma^2\)</span> (об этом мы поговорим позже, но обычно так и есть), он не несет информации о <span class="math inline">\(\beta_1\)</span> и при оценке параметров субстантивной модели (первый множитель) его можно проигнорировать. Поэтому распределение <span class="math inline">\(Y_0\)</span> может быть каким угодно, моделировать его не нужно. Распределение <span class="math inline">\(A\)</span> в нашем примере и вовсе задано рандомизацией.</p>
+<p>Так остается, пока <span class="math inline">\(A\)</span> и <span class="math inline">\(Y_0\)</span> наблюдаются у всех. Если бы у части пациентов не было <span class="math inline">\(Y_0\)</span>, второй множитель проигнорировать бы не получилось. Пришлось бы сделать допущение, которого при полных данных мы не делали, и, возможно, оценивать новые мешающие параметры, появившиеся только из-за наличия пропусков. Пропуски в предикторах – отдельная непростая история, и мы к ней обязательно вернемся.</p>
+</section>
+<section id="sec-auxiliary-variables" class="level3" data-number="8.4.3">
+<h3 data-number="8.4.3" class="anchored" data-anchor-id="sec-auxiliary-variables"><span class="header-section-number">8.4.3</span> Вспомогательные переменные</h3>
+<p>Пусть часть пациентов не пришла на очередной визит на 12-й неделе. Лечение они не прекращали, интеркуррентных событий нет – это просто пропуск по определению. На визите на 6-й неделе САД измерили у всех – это <span class="math inline">\(Y_6\)</span>.</p>
+<p>Предположим, что на 12-ю неделю чаще не приходят те, у кого давление на 6-й неделе осталось высоким. Тогда у пришедших давление в среднем ниже, чем у всех рандомизированных, и анализ только пришедших будет невалидным с точки зрения исследовательского вопроса.</p>
+<p><span class="math inline">\(Y_6\)</span> связан и с <span class="math inline">\(Y_{12}\)</span>, и с тем, пропущен ли <span class="math inline">\(Y_{12}\)</span>, и при этом наблюдается у всех.</p>
+<p>Это вспомогательная переменная (auxiliary variable): к вопросу она прямого отношения не имеет, но несет информацию о пропущенных значениях.</p>
+<p>Просто добавить <span class="math inline">\(Y_6\)</span> ковариатой в субстантивную модель нельзя:</p>
+<p><span class="math display">\[
+Y_{12}^{(i)} = \beta_0^* + \beta_1^* A^{(i)} + \beta_2^* Y_0^{(i)} + \beta_3^* Y_6^{(i)} + \varepsilon^{*(i)}
+\]</span></p>
+<p><span class="math inline">\(\beta_1^*\)</span> – разница между группами у пациентов с одинаковым давлением на 6-й неделе. Но <span class="math inline">\(Y_6\)</span> сам зависит от лечения.</p>
+<p>Если препарат подействовал уже к 6-й неделе, то, сравнивая группы при одинаковом <span class="math inline">\(Y_6\)</span>, мы удаляем ту часть эффекта, которая успела проявиться.</p>
+<p>Это ответ на другой вопрос, и он к тому же уже не «защищен» рандомизацией. А задача была обойти пропуски, а не поменять вопрос.</p>
+<p>Поэтому <span class="math inline">\(Y_6\)</span> включают не в субстантивную модель, а в модель полных данных рядом с ней. <span class="math inline">\(A\)</span> и <span class="math inline">\(Y_0\)</span> по-прежнему остаются заданным нами условием, их распределение мы не моделируем:</p>
+<p><span class="math display">\[
+f(Y_{12}, Y_6 \mid A, Y_0, \theta) = f(Y_{12} \mid A, Y_0, \beta, \sigma^2)\, f(Y_6 \mid Y_{12}, A, Y_0, \gamma)
+\]</span></p>
+<p>Первый множитель – прежняя субстантивная модель.</p>
+<p>Второй описывает, как <span class="math inline">\(Y_6\)</span> связан с остальными переменными, а его параметры <span class="math inline">\(\gamma\)</span> – еще одни мешающие параметры.</p>
+<p>Если проинтегрировать по <span class="math inline">\(Y_6\)</span>, второй множитель исчезнет:</p>
+<p><span class="math display">\[
+\int f(Y_{12}, Y_6 \mid A, Y_0, \theta)\, dY_6 = f(Y_{12} \mid A, Y_0, \beta, \sigma^2)
+\]</span></p>
+<p>Значит, <span class="math inline">\(\beta_1\)</span> сохраняет прежний смысл, а вектор параметров <span class="math inline">\(\theta\)</span> просто становится длиннее:</p>
+<p><span class="math display">\[
+\theta = (\beta_1, \eta, \gamma)
+\]</span></p>
+<p>Что нам дает вспомогательная переменная, зависит от того, с чем она связана (подробно обсудим это позже):</p>
+<ul>
+<li>и с переменной, в которой есть пропуски, и с самим фактом пропуска – уменьшает смещение эстиматора параметров интереса;</li>
+<li>только с переменной – повышает точность оценивания параметров интереса: возвращает часть информации, потерянной вместе с пропусками;</li>
+<li>только с фактом пропуска – пользы практически не дает.</li>
+</ul>
+</section>
+<section id="sec-nuisance-matter" class="level3" data-number="8.4.4">
+<h3 data-number="8.4.4" class="anchored" data-anchor-id="sec-nuisance-matter"><span class="header-section-number">8.4.4</span> Мешающие – не значит безразличные нам</h3>
+<p>Мешающие параметры нам не интересны, но ошибка в формулировке «мешающей» части модели отражается на <span class="math inline">\(\beta_1\)</span>.</p>
+<p>Если, например, в группе препарата давление на 6-й неделе предсказывает давление на 12-й иначе, чем в контроле, а модель считает эту связь одинаковой, информация о пропущенных значениях будет перенесена неверно, и оценка эффекта будет смещенной.</p>
+<p>Поэтому вспомогательную часть модели тоже нужно строить аккуратно, а не по остаточному принципу (мы будем говорить об этом подробно в контексте множественной импутации).</p>
+</section>
+</section>
+<section id="sec-whats-next" class="level2" data-number="8.5">
+<h2 data-number="8.5" class="anchored" data-anchor-id="sec-whats-next"><span class="header-section-number">8.5</span> Что дальше</h2>
+<p>Позже в модели появится еще одна часть – модель того, у кого и почему оказались пропуски: <span class="math inline">\(f(M \mid Y, \psi)\)</span>, где <span class="math inline">\(M\)</span> – индикаторы пропусков, а <span class="math inline">\(\psi\)</span> – параметры механизма пропусков. Их тоже, как правило, оценивают не ради них самих. Один из центральных вопросов теории – когда эту часть игнорировать (в курсе это наша основная цель).</p>
+<p>Собираем все вместе для нашего примера:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 27%">
+<col style="width: 27%">
+<col style="width: 14%">
+<col style="width: 30%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Часть модели</th>
+<th style="text-align: left;">Переменные</th>
+<th style="text-align: left;">Параметры</th>
+<th style="text-align: left;">Роль</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Субстантивная модель</td>
+<td style="text-align: left;">Y₁₂ при заданных A, Y₀</td>
+<td style="text-align: left;">β₁</td>
+<td style="text-align: left;">параметр интереса</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;">β₀, β₂, σ²</td>
+<td style="text-align: left;">мешающие</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Предикторы</td>
+<td style="text-align: left;">A, Y₀</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">считаем фиксированными, пока нет пропусков</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Вспомогательная часть</td>
+<td style="text-align: left;">Y₆</td>
+<td style="text-align: left;">γ</td>
+<td style="text-align: left;">мешающие</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Механизм пропусков (позже)</td>
+<td style="text-align: left;">M</td>
+<td style="text-align: left;">ψ</td>
+<td style="text-align: left;">мешающие</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="sec-reasoning-order" class="level2" data-number="8.6">
+<h2 data-number="8.6" class="anchored" data-anchor-id="sec-reasoning-order"><span class="header-section-number">8.6</span> Порядок рассуждения</h2>
+<div class="line-block">вопрос (эстиманд) →<br>
+что в данных пропущено, а что не определено →<br>
+модель: параметры интереса, соответствующие эстиманду, + мешающие параметры + вспомогательные переменные →<br>
+допущения о том, почему данные пропущены →<br>
+метод</div>
+<div class="tg-source">
+<p><a href="https://t.me/tabulated_stats/330">Пост от 04.12.2026</a></p>
+</div>
+</section>
 </section>
 
-</main> <!-- /main -->
+</main>
+<!-- /main column -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";
@@ -303,7 +869,7 @@ ul.task-list li input[type="checkbox"] {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("https:\/\/bqmaks\.github\.io\/missing-data-notes\/");
+        var filterRegex = new RegExp('/' + window.location.host + '/');
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
@@ -630,19 +1196,10 @@ ul.task-list li input[type="checkbox"] {
     }
   });
   </script>
-<nav class="page-navigation">
-  <div class="nav-page nav-page-previous">
-  </div>
-  <div class="nav-page nav-page-next">
-      <a href="./intro.html" class="pagination-link" aria-label="Вступление">
-        <span class="nav-page-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Вступление</span></span> <i class="bi bi-arrow-right-short"></i>
-      </a>
-  </div>
-</nav>
 </div> <!-- /content -->
 
 
 
 
-<script src="site_libs/quarto-html/zenscroll-min.js"></script>
+<script src="index_files/libs/quarto-html/zenscroll-min.js"></script>
 </body></html>
